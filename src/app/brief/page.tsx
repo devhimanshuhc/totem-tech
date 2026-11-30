@@ -112,7 +112,7 @@ export default function Brief() {
 				<p className="mono b-links">
 					<a href={`${SITE}/`}>Live site →</a>
 					<a href={`${SITE}/?funnel`}>Live site with the funnel panel →</a>
-					<a href="https://github.com/himanshu-dev-codes/totem-tech">Code →</a>
+					<a href="https://github.com/devhimanshuhc/totem-tech">Code →</a>
 				</p>
 			</header>
 

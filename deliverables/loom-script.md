@@ -1,74 +1,98 @@
-# Loom script: Totem Tech open canvas (about 3½ minutes)
+# Loom script: Totem Tech open canvas (2 to 2½ minutes)
 
-Record with your face bubble on. Have two tabs ready: the live site with `?funnel` in the URL, and `/brief`.
-Talk to camera; you don't need to read word for word. Times are rough.
-
----
-
-## 0:00 – 0:20 · Who and what
-
-**Screen:** the site's hero, fog untouched.
-
-> Hi, I'm Himanshu. This is how I'd position and design Totem Tech's website. I'll cover what I built, why each part exists, and how I made and tested it. The brief and funnel are in the PDF too.
-
-## 0:20 – 0:55 · The positioning (the "what")
-
-**Screen:** still the hero. Click once on the glass so the sound turns on, then wipe across the totem.
-
-> Your job post says Totem solves "expensive leaks" for enterprises. I made that the whole site: *Software that stops the leak.* It works for all three of your buyers. Enterprises leak hours to manual work, established businesses leak customers to an old website, founders leak months to a slow launch.
->
-> The first thing you do on the site is wipe a fogged window to find the totem behind it, with the sound of glass being cleaned. That's the pitch acted out: Totem clears the fog so you can see where the money goes.
-
-## 0:55 – 1:35 · The funnel (the "why")
-
-**Screen:** scroll slowly. Point at the funnel panel in the corner as events tick.
-
-> Every section has one job, and each step fires a tracked event. You can watch them in the corner.
->
-> - The statement names the leak.
-> - **Who it's for**: one click puts you in a lane. Watch: I pick *established business*.
-> - **Three blocks**: each offer is one block of the totem, with what we build and what we measure.
-> - **A day at the lab**: the method, audit, build, ship, measure, as one working day.
-
-**Screen:** scroll the day section through morning → night.
-
-## 1:35 – 2:10 · Conversion (the most important part)
-
-**Screen:** the calculator. It has already switched to *Website* because of the lane picked earlier. Move a slider.
-
-> This is where a visitor turns their own pain into a rupee figure. No email needed. Because I picked *established business*, it's already on the website mode.
->
-> The call to action isn't "contact us". It's *book an audit on this number*.
-
-**Screen:** click it. Show the form with the estimate attached, fill it, submit. Point at the panel: every step lit.
-
-> The estimate travels into the form, so Totem's first call starts from the client's own number. That's the whole funnel, from a fogged window to a booked audit.
-
-## 2:10 – 2:50 · The design (the "how it looks")
-
-**Screen:** the `/brief` page: design rationale, palette and type.
-
-> Two references, both changed to fit Totem. kate.fm for a tactile first screen, rebuilt with Totem's own object. tyshahello.win for the calm editorial page and the day-measured scroll, rewritten as Totem's method.
->
-> One physical moment, then a page that reads like a document: hairline grid, mono labels, a light serif, big numbers. Enterprise buyers trust calm. One accent colour, the vermilion of the leak.
-
-## 2:50 – 3:20 · How I built and tested it with AI
-
-**Screen:** the testing section of the brief.
-
-> I built it with Claude Code and used AI to test, not just to generate. Every section was screenshotted at four screen sizes in a real browser, and I fixed what the screenshots showed. The full funnel was clicked through by a script. Even the glass sound was tested: one stroke of the hand plays exactly one recorded stroke. And every fact on the site comes from your own job post. No invented clients.
-
-## 3:20 – 3:35 · Close
-
-**Screen:** back to the hero, wipe the glass once more.
-
-> With real access, the first week is wiring these events to your analytics, connecting the form to your CRM, and adding one case study per buyer. Thanks for watching. I'd love to talk.
+Face bubble on. Two tabs open: the live site with `?funnel` at the end of the URL, and `/brief`.
+Each step says what you **do** on screen, then what you **say** while doing it. Say it your way; these are talking points, not a script to read.
 
 ---
 
-### Checklist before you hit record
-- [ ] Open the live site with `?funnel` in the URL so the event panel shows.
-- [ ] Hard-refresh first so the preloader and the intro wipe play.
-- [ ] Turn the sound on with one click on the glass; check your mic doesn't pick it up too loud.
-- [ ] Pick **established business** in the audience section so the calculator switches on camera.
-- [ ] Have `/brief` open in a second tab.
+## 1 · Intro (0:00 – 0:25)
+
+**Do:** Sit on the hero. Don't touch anything yet. Just look at the camera.
+
+**Say:**
+
+> Hi, I'm Himanshu, a full-stack engineer. I graduated this year, but I've been shipping real products since 2023. Most recently I built Medurun, a live ambulance dispatch system, end to end on my own. Before that, the backend for Evra, an AI health app with 3,000 users. So, less on paper, more in production. Let me show you Totem.
+
+---
+
+## 2 · The idea (0:25 – 0:50)
+
+**Do:** Click once on the glass so the sound comes on. Then wipe slowly across the totem's face.
+
+**Say:**
+
+> Your job post says you fix expensive leaks. So I built the whole site around that one word. Software that stops the leak.
+
+**Do:** Keep wiping. Let the fog creep back.
+
+**Say:**
+
+> You start by wiping the fog off the glass, and the totem's behind it. That's the pitch. Totem clears the fog so you can see where the money's going.
+
+---
+
+## 3 · Picking a lane (0:50 – 1:10)
+
+**Do:** Scroll down past the statement. Glance at the funnel panel in the bottom corner.
+
+**Say:**
+
+> Every section has one job, and each step gets tracked. You can see them lighting up down here.
+
+**Do:** In "Who it's for", click **I run an established business**.
+
+**Say:**
+
+> You sell to three very different people, so I let them pick. I'll be a business owner. Now the rest of the page is set up for me.
+
+---
+
+## 4 · The offers and the method (1:10 – 1:30)
+
+**Do:** Scroll to the three blocks. Hover one so it bursts apart. Keep scrolling into the day section and let it go from morning to night.
+
+**Say:**
+
+> These are your three offers, one block of the totem each, with what we'd measure on every one. And this is how you work, shown as a single day. Audit in the morning, build at noon, ship by evening, numbers overnight.
+
+---
+
+## 5 · The number (1:30 – 1:55)
+
+**Do:** Scroll to the calculator. Point out it's already on **Website**. Drag the visitors slider and watch the rupee figure move.
+
+**Say:**
+
+> This is my favourite part. It's already on the website version because of what I picked earlier. A vague problem turns into a rupee figure, and nobody asks for your email.
+
+**Do:** Click **Book an audit on this number**. Show the estimate sitting at the top of the form.
+
+**Say:**
+
+> And the button isn't "contact us". It's "book an audit on this number". The estimate comes along, so your first call starts from their own figure.
+
+---
+
+## 6 · How it was made, and goodbye (1:55 – 2:20)
+
+**Do:** Switch to the `/brief` tab. Scroll slowly past the funnel diagram and stop on the testing section.
+
+**Say:**
+
+> All the reasoning's in this brief and the PDF: the funnel, the path for each buyer, the design choices. I built it with Claude Code and used AI to test it as well. Screenshots at four screen sizes, a script that clicks through the whole funnel, even a test for the glass sound.
+
+**Do:** Look back at the camera.
+
+**Say:**
+
+> Every fact on the site comes from your own job post. Thanks for watching. I'd really like to talk.
+
+---
+
+### Before you hit record
+
+- [ ] Hard-refresh the site with `?funnel` so the preloader and the opening wipe play.
+- [ ] Check the glass sound isn't too loud in your mic.
+- [ ] Know where "I run an established business" is, so the click is quick.
+- [ ] Keep `/brief` open in the second tab.
+- [ ] Running long? Cut step 4 down to one sentence first.

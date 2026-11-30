@@ -10,3 +10,4 @@ review-receipts
 source-assets/
 .claude/
 .env*
+*.mp4
