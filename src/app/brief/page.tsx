@@ -78,8 +78,9 @@ export default function Brief() {
 					looks, moves and sounds.
 				</p>
 				<p className="mono b-links">
-					<a href="/">Live site →</a>
-					<a href="/?funnel">Live site with the funnel panel →</a>
+					<a href="https://totem-taupe-iota.vercel.app/">Live site →</a>
+					<a href="https://totem-taupe-iota.vercel.app/?funnel">Live site with the funnel panel →</a>
+					<a href="https://github.com/himanshu-dev-codes/totem-tech">Code →</a>
 				</p>
 			</header>
 

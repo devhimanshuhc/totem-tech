@@ -405,8 +405,14 @@
 	.b-swatch i {
 		height: 56px;
 	}
+	.b-links {
+		flex-direction: column;
+		gap: 8px;
+	}
 	.b-links a::after {
-		content: " (" attr(href) ")";
+		content: "  " attr(href);
+		text-transform: none;
+		color: var(--muted);
 	}
 	* {
 		-webkit-print-color-adjust: exact;
