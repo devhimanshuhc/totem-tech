@@ -1,0 +1,415 @@
+/* The brief: the same system as the site, laid out as a document that also prints to A4. */
+
+.brief {
+	max-width: 1200px;
+	margin: 0 auto;
+	padding: 48px var(--pad) 32px;
+	color: var(--ink);
+}
+.brief a {
+	text-decoration: underline;
+	text-underline-offset: 3px;
+}
+.b-label {
+	display: flex;
+	justify-content: space-between;
+	gap: 16px;
+	padding-top: 10px;
+	border-top: 1px solid var(--line);
+	margin-bottom: 36px;
+	font-size: 0.7rem;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+}
+.b-cover {
+	min-height: 72vh;
+	display: flex;
+	flex-direction: column;
+	justify-content: flex-end;
+	padding-bottom: 48px;
+}
+.b-cover .b-label {
+	margin-bottom: auto;
+}
+.b-title {
+	font-size: clamp(3rem, 2rem + 4vw, 6rem);
+	margin-top: 48px;
+}
+.b-lead {
+	margin-top: 24px;
+	max-width: 52ch;
+	font-size: 1.2rem;
+	line-height: 1.45;
+}
+.b-links {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 24px;
+	margin-top: 28px;
+	font-size: 0.8rem;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+}
+.b-sec {
+	padding: 56px 0;
+}
+.b-grid {
+	display: grid;
+	grid-template-columns: 0.42fr 0.58fr;
+	gap: 32px;
+}
+.b-gap {
+	margin-top: 48px;
+}
+.b-h2 {
+	font-size: clamp(2.25rem, 1.6rem + 2.4vw, 3.75rem);
+}
+.b-h3 {
+	font-size: clamp(1.6rem, 1.3rem + 1vw, 2.25rem);
+}
+.b-body p + p {
+	margin-top: 16px;
+}
+.b-body p,
+.b-note,
+.b-list li {
+	line-height: 1.55;
+}
+.b-quote {
+	font-size: clamp(2rem, 1.5rem + 2vw, 3.25rem);
+	color: var(--signal-deep);
+	margin-bottom: 16px;
+}
+.b-k {
+	font-size: 0.68rem;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+	color: var(--muted);
+	margin-top: 14px;
+	margin-bottom: 4px;
+}
+.b-facts {
+	border-top: 1px solid var(--line);
+}
+.b-facts > div {
+	display: grid;
+	grid-template-columns: 150px 1fr;
+	gap: 16px;
+	padding: 12px 0;
+	border-bottom: 1px solid var(--line);
+}
+.b-facts dt {
+	font-size: 0.68rem;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+	color: var(--muted);
+	padding-top: 3px;
+}
+.b-icps {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	border-top: 1px solid var(--ink);
+}
+.b-icp {
+	padding: 16px 20px 24px;
+	border-right: 1px solid var(--line);
+}
+.b-icp:first-child {
+	padding-left: 0;
+}
+.b-icp:last-child {
+	border-right: 0;
+}
+.b-note {
+	margin-top: 16px;
+	max-width: 70ch;
+	color: var(--muted);
+}
+
+/* the funnel: bars narrowing stage by stage, reasons beside them */
+.b-funnel {
+	margin-top: 32px;
+	display: grid;
+	gap: 10px;
+}
+.b-funnel li {
+	display: grid;
+	grid-template-columns: 0.5fr 0.5fr;
+	gap: 24px;
+	align-items: center;
+}
+.b-bar {
+	width: var(--w);
+	min-height: 64px;
+	display: grid;
+	grid-template-columns: auto 1fr;
+	grid-template-rows: auto auto;
+	column-gap: 14px;
+	align-content: center;
+	padding: 10px 16px;
+	background: var(--ink);
+	color: var(--bone);
+	border-radius: 4px;
+	justify-self: center;
+}
+.b-funnel li:last-child .b-bar {
+	background: var(--signal);
+	color: var(--ink);
+}
+.b-bar > span:first-child {
+	grid-row: span 2;
+	font-size: 0.75rem;
+	opacity: 0.7;
+	align-self: center;
+}
+.b-bar strong {
+	font-weight: 400;
+	font-size: 1.5rem;
+	line-height: 1;
+}
+.b-ev {
+	font-size: 0.66rem;
+	letter-spacing: 0.04em;
+	opacity: 0.75;
+	margin-top: 4px;
+	word-break: break-word;
+}
+.b-why p:last-child {
+	font-size: 0.95rem;
+	line-height: 1.5;
+}
+.b-watch {
+	margin-top: 36px;
+	padding: 20px 24px;
+	background: var(--paper);
+	border-radius: 4px;
+}
+.b-watch ul,
+.b-list {
+	display: grid;
+	gap: 8px;
+	margin-top: 8px;
+	padding-left: 18px;
+	list-style: square;
+}
+
+/* flow: three lanes of steps joined by arrows */
+.b-flows {
+	display: grid;
+	gap: 18px;
+	margin-top: 32px;
+}
+.b-flow ol {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	align-items: center;
+}
+.b-flow li {
+	padding: 8px 12px;
+	border: 1px solid var(--ink);
+	border-radius: 999px;
+	font-size: 0.9rem;
+}
+.b-flow li:last-child {
+	background: var(--ink);
+	color: var(--bone);
+}
+.b-flow li + li::before {
+	content: "→";
+	margin-right: 8px;
+	margin-left: -2px;
+	color: var(--signal-deep);
+}
+
+.b-swatches {
+	display: grid;
+	grid-template-columns: repeat(4, 1fr);
+	gap: 20px;
+	margin-top: 48px;
+}
+.b-swatch i {
+	display: block;
+	height: 96px;
+	border-radius: 4px;
+	box-shadow: inset 0 0 0 1px var(--line);
+}
+.b-swatch p:last-child {
+	font-size: 0.9rem;
+	line-height: 1.45;
+}
+.b-type {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 24px 32px;
+	margin-top: 48px;
+	padding-top: 20px;
+	border-top: 1px solid var(--line);
+}
+.b-spec {
+	font-size: 2.25rem;
+}
+.b-spec-mono {
+	font-size: 1rem;
+	letter-spacing: 0.08em;
+}
+.b-wordmark {
+	font-family: var(--font-display), sans-serif;
+	font-weight: 900;
+	font-stretch: 125%;
+	font-size: 3.5rem;
+	line-height: 1;
+}
+.b-next {
+	max-width: 80ch;
+}
+.b-foot {
+	display: flex;
+	justify-content: space-between;
+	flex-wrap: wrap;
+	gap: 12px;
+	padding-top: 14px;
+	border-top: 1px solid var(--line);
+	font-size: 0.7rem;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+	color: var(--muted);
+}
+
+@media (max-width: 900px) {
+	.b-grid,
+	.b-icps,
+	.b-type {
+		grid-template-columns: 1fr;
+	}
+	.b-icp,
+	.b-icp:first-child {
+		padding: 16px 0 24px;
+		border-right: 0;
+		border-bottom: 1px solid var(--line);
+	}
+	.b-funnel li {
+		grid-template-columns: 1fr;
+		gap: 8px;
+	}
+	.b-bar {
+		width: 100%;
+	}
+	.b-swatches {
+		grid-template-columns: 1fr 1fr;
+	}
+	.b-facts > div {
+		grid-template-columns: 1fr;
+		gap: 4px;
+	}
+}
+
+/* print / PDF: A4, sections kept whole where possible */
+.b-shots {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 20px;
+}
+.b-shot img {
+	width: 100%;
+	height: auto;
+	border-radius: 4px;
+	box-shadow: 0 0 0 1px var(--line);
+}
+@media (max-width: 900px) {
+	.b-shots {
+		grid-template-columns: 1fr;
+	}
+}
+
+/* landscape A4 keeps the desktop layout: the funnel keeps its shape, the lanes sit side by side */
+@page {
+	size: A4 landscape;
+	margin: 12mm 14mm 12mm;
+}
+@media print {
+	html {
+		background: #fff;
+	}
+	.brief {
+		padding: 0;
+		max-width: none;
+		font-size: 10.5pt;
+	}
+	.b-cover {
+		min-height: 170mm;
+	}
+	.b-shot {
+		break-inside: avoid;
+	}
+	.b-break {
+		break-before: page;
+	}
+	.b-icp,
+	.b-funnel li,
+	.b-flow,
+	.b-swatch,
+	.b-watch,
+	.b-facts > div {
+		break-inside: avoid;
+	}
+	/* keep the desktop grid on paper, whatever width the printer reports */
+	.b-grid {
+		grid-template-columns: 0.42fr 0.58fr;
+	}
+	.b-icps {
+		grid-template-columns: repeat(3, 1fr);
+	}
+	.b-icp {
+		border-right: 1px solid var(--line);
+		border-bottom: 0;
+		padding: 12px 16px 16px;
+	}
+	.b-icp:first-child {
+		padding-left: 0;
+	}
+	.b-icp:last-child {
+		border-right: 0;
+	}
+	.b-funnel li {
+		grid-template-columns: 0.5fr 0.5fr;
+	}
+	.b-bar {
+		width: var(--w);
+		min-height: 52px;
+	}
+	.b-type {
+		grid-template-columns: 1fr 1fr;
+	}
+	.b-swatches {
+		grid-template-columns: repeat(4, 1fr);
+	}
+	.b-facts > div {
+		grid-template-columns: 150px 1fr;
+	}
+	.b-shots {
+		grid-template-columns: 1fr 1fr;
+		gap: 10px 16px;
+	}
+	.b-shot img {
+		max-height: 74mm;
+		object-fit: cover;
+		object-position: top;
+	}
+	.b-sec {
+		padding: 28px 0;
+	}
+	.b-label {
+		margin-bottom: 20px;
+	}
+	.b-swatch i {
+		height: 56px;
+	}
+	.b-links a::after {
+		content: " (" attr(href) ")";
+	}
+	* {
+		-webkit-print-color-adjust: exact;
+		print-color-adjust: exact;
+	}
+}

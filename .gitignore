@@ -1,0 +1,12 @@
+node_modules
+.next
+out
+.DS_Store
+*.tsbuildinfo
+next-env.d.ts
+.vercel
+receipts
+review-receipts
+source-assets/
+.claude/
+.env*
