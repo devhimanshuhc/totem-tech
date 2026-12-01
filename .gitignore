@@ -11,3 +11,4 @@ source-assets/
 .claude/
 .env*
 *.mp4
+*.mov
